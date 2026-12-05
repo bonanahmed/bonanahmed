@@ -22,7 +22,7 @@
 
 I'm an Applied AI Engineer with a background in mechatronics. I work on AI for machines and physical systems, and I build the hardware and control side myself.
 
-I studied mechatronics at Politeknik Manufaktur Bandung (Polman) and computer science at BINUS University, and I have 6+ years of experience in software and industrial automation. My work covers PLCs, SCADA, sensors, embedded devices, cloud platforms and the AI that runs on top of them.
+I have 6+ years of experience in software and industrial automation. My work covers PLCs, SCADA, sensors, embedded devices, cloud platforms and the AI that runs on top of them.
 
 ---
 
@@ -222,17 +222,6 @@ A CNC training machine for **PT EFCONUCO Teknik Indonesia**, reverse-engineered 
 **Cloud & Infrastructure**
 
 `AWS` `Terraform` `Docker` `GitHub Actions` `Linux` `Proxmox` `Keycloak`
-
----
-
-### Education
-
-**B.Sc. Computer Science**, Bina Nusantara University  
-GPA **3.82 / 4.00**  
-Thesis: *Development of a Holographic Artificial Intelligence Virtual Assistant Based on ChatGPT Using Unreal Engine 5 and MetaHuman*
-
-**Mechatronics (coursework)**, Politeknik Manufaktur Bandung  
-Head of Robotics. Reached the national finals of the Indonesian Robot Contest (KRI) for the first time in 10 years, won regional rounds in two categories, and competed at the All Japan Robot Sumo Tournament 2018.
 
 ---
 
