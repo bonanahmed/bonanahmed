@@ -30,7 +30,7 @@ I have 6+ years of experience in software and industrial automation. My work cov
 
 **AI for physical systems**
 
-AI Agents · LangGraph · RAG · MCP · Evals · Guardrails · Human-in-the-loop · Fine-tuning · Computer Vision
+AI Agents · LangGraph · RAG · MCP · Evals · Guardrails · Human-in-the-loop · Computer Vision
 
 **Industrial automation**
 
@@ -63,10 +63,9 @@ An AI agent that turns plain-language requests into SCADA screens and alarms, bu
 - LangGraph agent with self-checks and human approval
 - RAG with hybrid search (pgvector)
 - MCP server
-- Evals with an LLM judge, gating CI
+- Three-stage evals with deterministic grading, gating CI
 - Guardrails and PLC interlocks
 - Langfuse tracing and cost control
-- QLoRA fine-tuned model, served in-house
 - Live PLC connections over OPC UA, Modbus TCP and Siemens S7
 
 PLC writes stay blocked until a human approves the change.
@@ -197,7 +196,7 @@ A CNC training machine for **PT EFCONUCO Teknik Indonesia**, reverse-engineered 
 
 **AI**
 
-`LangGraph` `RAG` `pgvector` `MCP` `LLM Evaluation` `Langfuse` `QLoRA` `YOLO` `Computer Vision`
+`LangGraph` `RAG` `pgvector` `MCP` `LLM Evaluation` `Langfuse` `YOLO` `Computer Vision`
 
 **Industrial & Real-Time**
 
