@@ -1,7 +1,7 @@
 <p align="center">
   <b>Adnan Ahmad</b><br/>
-  Software Engineer · AI & System Integration · Real-Time Systems<br/>
-  <sub>Building production systems that connect software, infrastructure, AI, and physical operations.</sub>
+  Applied AI Engineer · Mechatronics<br/>
+  <sub>AI agents for physical systems</sub>
 </p>
 
 <p align="center">
@@ -11,64 +11,38 @@
   <a href="https://www.linkedin.com/in/bonanahmed">
     <img src="https://img.shields.io/badge/LinkedIn-bonanahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="https://github.com/bonanahmed/case-studies">
+    <img src="https://img.shields.io/badge/Case_studies-bonanahmed%2Fcase--studies-2E7D32?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 ### About
 
-I build software for systems that need to interact with the real world.
+I'm an Applied AI Engineer with a background in mechatronics. I work on AI for machines and physical systems, and I build the hardware and control side myself.
 
-Over the past **6+ years**, I have worked on production systems across utilities, manufacturing, government, healthcare, and enterprise environments.
-
-My work sits between **software engineering, system integration, infrastructure, real-time data, and applied AI**.
-
-I typically work across the full engineering lifecycle:
-
-- technical discovery and requirements
-- software and system architecture
-- backend and frontend development
-- external system integration
-- infrastructure and deployment
-- production operations and support
-
-I am particularly interested in engineering problems where applications, devices, infrastructure, data sources, and operational workflows need to work together reliably.
+I studied mechatronics at Politeknik Manufaktur Bandung (Polman) and computer science at BINUS University, and I have 6+ years of experience in software and industrial automation. My work covers PLCs, SCADA, sensors, embedded devices, cloud platforms and the AI that runs on top of them.
 
 ---
 
-### Work Experience
+### What I Build
 
-| Role | Company | Period |
-|---|---|---|
-| **Founder & Lead Software Engineer** | Digibay | Apr 2023 – Present |
-| **Full-Stack Developer** | Digitsense Limited | Aug 2022 – Mar 2023 |
-| **Mobile Developer** | PT Leholeh Rasa Nusantara | May 2021 – Dec 2021 |
-| **Junior Software Engineer** | PT Majapahit Teknologi Nusantara | Sep 2020 – Dec 2020 |
-| **Frontend Developer Intern** | PT Aksara Digital Indonesia | Oct 2019 – Jan 2020 |
+**AI for physical systems**
 
----
+AI Agents · LangGraph · RAG · MCP · Evals · Guardrails · Human-in-the-loop · Fine-tuning · Computer Vision
 
-### What I Work On
+**Industrial automation**
 
-**System Integration**
+PLC · SCADA · HMI · OPC UA · Modbus · MQTT · MES · 2D Digital Twins
 
-APIs · Enterprise Applications · PLC · SCADA · GIS · Identity Systems · External Platforms
+**Embedded hardware**
 
-**Real-Time Systems**
+ESP32 · Raspberry Pi · Arduino · PCB Design · SOLIDWORKS · UART · I2C · SPI · RS-485 · CAN
 
-WebSocket · MQTT · Change Data Capture · Telemetry · Event-Driven Architecture
+**Production software and infrastructure**
 
-**Backend & Distributed Systems**
-
-Node.js · TypeScript · Python · PostgreSQL · MongoDB · Redis
-
-**Infrastructure & Platform Engineering**
-
-AWS · Terraform · Docker · CI/CD · Linux · Observability · Proxmox
-
-**Applied AI**
-
-LLM Integration · Tool Calling · Structured Outputs · RAG · AI Agents · Evaluation
+Python · TypeScript · Go · Node.js · PostgreSQL · MongoDB · Event-Driven Architecture · AWS · Terraform · Docker
 
 ---
 
@@ -78,21 +52,61 @@ LLM Integration · Tool Calling · Structured Outputs · RAG · AI Agents · Eva
 <tr>
 <td width="50%" valign="top">
 
+<h3 align="center">Cadiaq</h3>
+
+<p align="center">
+  Agentic AI SCADA Builder
+</p>
+
+An AI agent that turns plain-language requests into SCADA screens and alarms, built to run next to real equipment.
+
+- LangGraph agent with self-checks and human approval
+- RAG with hybrid search (pgvector)
+- MCP server
+- Evals with an LLM judge, gating CI
+- Guardrails and PLC interlocks
+- Langfuse tracing and cost control
+- QLoRA fine-tuned model, served in-house
+- Live PLC connections over OPC UA, Modbus TCP and Siemens S7
+
+PLC writes stay blocked until a human approves the change.
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">Swiftlet Farm System</h3>
+
+<p align="center">
+  Embedded Control and Machine Vision
+</p>
+
+A climate control system for a swiftlet (edible bird's nest) farm, designed and built end to end. In use on a working farm.
+
+- Custom PCB and firmware
+- ESP32 and Raspberry Pi
+- Closed-loop humidity and temperature control
+- YOLO computer vision that counts the birds
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 <h3 align="center">AIRSO</h3>
 
 <p align="center">
   Irrigation Decision Support System
 </p>
 
-Decision-support and operational platform developed with **PUPR BBWS Serayu Opak** and **Universitas Gadjah Mada**.
+Decision-support platform built with **PUPR BBWS Serayu Opak** and **Universitas Gadjah Mada**. It is the first system to put a UGM lecturer's doctoral irrigation calculations into production.
 
 - 14 dams
 - 493 water-gate points
-- 27 real-time telemetry streams
-- SCADA, GIS, CCTV, and field-system integration
-- Delivered within 3 months
-
-The platform translates irrigation calculations and telemetry data into operational workflows used by field operators.
+- 27 real-time SCADA telemetry streams
+- SCADA, GIS, CCTV and field-system integration
+- Delivered in 3 months after a previous 6-month attempt stalled
 
 </td>
 
@@ -101,21 +115,14 @@ The platform translates irrigation calculations and telemetry data into operatio
 <h3 align="center">AIVA</h3>
 
 <p align="center">
-  AI Virtual Assistant
+  Conversational Digital Avatar
 </p>
 
-Real-time AI-powered digital avatar built with **Unreal Engine 5** and **MetaHuman**.
+A conversational digital avatar built with **ChatGPT**, **ElevenLabs**, **Unreal Engine 5** and **MetaHuman**.
 
-Originally developed in three days for **World Water Forum 2024**, then expanded into a reusable AI platform.
-
-Capabilities include:
-
-- LLM integration
-- structured outputs
-- constrained tool calling
-- SCADA telemetry access
-- validated operational commands
-- real-time digital-human interaction
+- Built in three days for **World Water Forum 2024**
+- Connected to a SCADA backend to read live telemetry and trigger allow-listed commands (**GITEX Asia 2025**)
+- Adapted as the Diponegoro Digital Avatar for the **National Gallery of Indonesia**
 
 </td>
 </tr>
@@ -129,32 +136,28 @@ Capabilities include:
   Real-Time Infrastructure Monitoring
 </p>
 
-Distributed operational platform integrating enterprise applications, GIS, SCADA, PLCs, IoT devices, authentication, and telemetry.
+Operational platform connecting enterprise applications, GIS, SCADA, PLCs, IoT devices and telemetry. Field sensors installed and calibrated on site.
 
 - 4 operational branches
 - 127 infrastructure assets
-- ~365,000 telemetry readings/month
-- real-time system integration
-- centralized operational visibility
+- ~365,000 telemetry readings per month
+- Modbus, OPC UA and MQTT
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">Production Infrastructure</h3>
+<h3 align="center">CNC Training Simulator</h3>
 
 <p align="center">
-  Platform & DevOps
+  Hardware Build and Reverse Engineering
 </p>
 
-Designed and operated infrastructure supporting production applications and operational systems.
+A CNC training machine for **PT EFCONUCO Teknik Indonesia**, reverse-engineered and rebuilt from scratch.
 
-- 71 containerized services
-- 15 virtual machines
-- databases and object storage
-- authentication and messaging
-- monitoring and observability
-- 99.97% uptime over 12 months
+- Electrical design in EasyEDA
+- Enclosure in SOLIDWORKS
+- FANUC ladder logic
 
 </td>
 </tr>
@@ -164,79 +167,72 @@ Designed and operated infrastructure supporting production applications and oper
 
 ### Other Engineering Work
 
-- **AKTIV COVID-19 Tracing Platform** — provincial tracing platform supporting ~4,000 healthcare and field workers across 78 subdistricts and ~34,000 tracing records.
-- **PANDAWA** — integrated utility dashboard covering billing, finance, HR, and real-time IoT monitoring.
-- **Groundwater Irrigation GIS Platform** — geospatial infrastructure management with real-time groundwater, flow, pump, and sensor monitoring.
-- **FUXA SCADA Platform** — event-driven SCADA architecture using Debezium CDC, MQTT, MySQL, PLC integration, and FUXA.
-- **Carlisle & Etcetera ERP** — frontend development for an ERP platform replacing a legacy system used for approximately 30 years.
-- **Pharmaceutical WMS** — recovered a delayed warehouse management project and delivered it to production within three months.
+- **Polman MES 2D Digital Twin:** real-time digital twin of a manufacturing execution line, with a mobile app to monitor and control Mitsubishi PLC equipment.
+- **Nabati Production Line Visualization:** live process visualization of a noodle production line over Mitsubishi OPC.
+- **Toyota Indonesia Academy Smart Classroom:** Omron PLC lighting and AC control with face recognition integration.
+- **Bukaka Forging Industries HMI:** custom C# HMI for a Siemens-based test system.
+- **FUXA SCADA Platform:** event-driven SCADA using PLCs, MySQL, Debezium CDC, MQTT and FUXA.
+- **Production Infrastructure:** 71 containerized services on 15 virtual machines, 99.97% uptime over 12 months.
+- **AKTIV COVID-19 Tracing Platform:** provincial tracing system for ~4,000 health and field workers across 78 subdistricts.
+- **Carlisle & Etcetera ERP:** frontend for an ERP platform replacing a ~30-year-old legacy system.
+- **Pharmaceutical WMS:** took over a delayed warehouse management system and delivered it to production in three months.
+
+---
+
+### Work Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Founder & Lead Engineer** | Digibay | Apr 2023 – Present |
+| **Teaching Assistant, Artificial Intelligence** | BINUS University | Nov 2026 – Present |
+| **Mechatronics & Software Engineer** | Freelance | Sep 2019 – Present |
+| **Full-Stack Developer** | Digitsense Limited | Aug 2022 – Mar 2023 |
+| **Mobile Developer** | PT Leholeh Rasa Nusantara | May 2021 – Dec 2021 |
+| **Junior Software Engineer** | PT Majapahit Teknologi Nusantara | Sep 2020 – Dec 2020 |
+| **Frontend Developer Intern** | PT Aksara Digital Indonesia | Oct 2019 – Jan 2020 |
 
 ---
 
 ### Engineering Stack
 
+**AI**
+
+`LangGraph` `RAG` `pgvector` `MCP` `LLM Evaluation` `Langfuse` `QLoRA` `YOLO` `Computer Vision`
+
+**Industrial & Real-Time**
+
+`PLC` `SCADA` `HMI` `WinCC` `OPC UA` `Modbus` `MQTT` `Debezium CDC` `FUXA` `GIS`
+
+**Embedded & Hardware**
+
+`ESP32` `Raspberry Pi` `Arduino` `EasyEDA` `SOLIDWORKS` `FANUC Ladder`
+
 **Languages**
 
-`TypeScript` `JavaScript` `Python` `SQL` `Go`
+`Python` `TypeScript` `JavaScript` `Go` `C#` `C++` `Java` `Kotlin` `SQL`
 
-**Backend**
+**Backend & Frontend**
 
-`Node.js` `Express.js` `REST APIs` `WebSocket` `Background Jobs`
+`Node.js` `FastAPI` `NestJS` `Express.js` `WebSocket` `React` `Next.js` `Vue.js` `Flutter`
 
-**Frontend**
+**Data**
 
-`React` `Next.js` `Vue.js`
-
-**Databases**
-
-`PostgreSQL` `MongoDB` `MySQL` `Redis`
-
-**Architecture**
-
-`Distributed Systems` `Event-Driven Architecture` `Clean Architecture` `Hexagonal Architecture` `Microservices`
+`PostgreSQL` `MongoDB` `MySQL` `Redis` `Kafka` `RabbitMQ`
 
 **Cloud & Infrastructure**
 
-`AWS` `Terraform` `Docker` `GitHub Actions` `Linux` `Traefik` `Proxmox`
-
-**Identity & Security**
-
-`OAuth 2.0` `OpenID Connect` `RBAC` `Keycloak`
-
-**Industrial & Real-Time Systems**
-
-`MQTT` `SCADA` `PLC Integration` `Debezium CDC` `GIS` `Telemetry`
-
-**AI**
-
-`LLM Integration` `Tool Calling` `Structured Outputs` `RAG` `AI Agents` `Evaluation`
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true"
-    width="48%"
-  />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true"
-    width="48%"
-  />
-</p>
+`AWS` `Terraform` `Docker` `GitHub Actions` `Linux` `Proxmox` `Keycloak`
 
 ---
 
 ### Education
 
-**B.Sc. Computer Science**  
-Bina Nusantara University
+**B.Sc. Computer Science**, Bina Nusantara University  
+GPA **3.82 / 4.00**  
+Thesis: *Development of a Holographic Artificial Intelligence Virtual Assistant Based on ChatGPT Using Unreal Engine 5 and MetaHuman*
 
-GPA: **3.82 / 4.00**
-
-Thesis:  
-*Development of a Holographic Artificial Intelligence Virtual Assistant Based on ChatGPT Using Unreal Engine 5 and MetaHuman*
+**Mechatronics (coursework)**, Politeknik Manufaktur Bandung  
+Head of Robotics. Reached the national finals of the Indonesian Robot Contest (KRI) for the first time in 10 years, won regional rounds in two categories, and competed at the All Japan Robot Sumo Tournament 2018.
 
 ---
 
@@ -244,4 +240,6 @@ Thesis:
   <a href="https://adnan-ahmad.com">Portfolio</a>
   ·
   <a href="https://www.linkedin.com/in/bonanahmed">LinkedIn</a>
+  ·
+  <a href="https://github.com/bonanahmed/case-studies">Case Studies</a>
 </p>
