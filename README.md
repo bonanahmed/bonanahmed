@@ -78,15 +78,15 @@ PLC writes stay blocked until a human approves the change.
 <h3 align="center">Swiftlet Farm System</h3>
 
 <p align="center">
-  Embedded Control and Machine Vision
+  Embedded Monitoring and Machine Vision
 </p>
 
-A climate control system for a swiftlet (edible bird's nest) farm, designed and built end to end. In use on a working farm.
+A monitoring system for a swiftlet (edible bird's nest) farm, designed and built end to end. In use on a working farm.
 
 - Custom PCB and firmware
 - ESP32 and Raspberry Pi
-- Closed-loop humidity and temperature control
-- YOLO computer vision on an on-site gateway that counts the birds
+- Humidity and temperature monitoring
+- YOLO computer vision on an on-site gateway that counts the birds to show whether conditions are right
 - Over-the-air firmware updates
 
 </td>
