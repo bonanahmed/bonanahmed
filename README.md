@@ -61,12 +61,13 @@ Python · TypeScript · Go · Node.js · PostgreSQL · MongoDB · Event-Driven A
 An AI agent that turns plain-language requests into SCADA screens and alarms, built to run next to real equipment.
 
 - LangGraph agent with self-checks and human approval
+- Input by prompt, spreadsheet, visual editor or manual configuration
 - RAG with hybrid search (pgvector)
 - MCP server
 - Three-stage evals with deterministic grading, gating CI
 - Guardrails and PLC interlocks
 - Langfuse tracing and cost control
-- Live PLC connections over OPC UA, Modbus TCP and Siemens S7
+- Live PLC connections over OPC UA, Modbus TCP and Siemens S7, with a historian
 
 PLC writes stay blocked until a human approves the change.
 
@@ -85,7 +86,8 @@ A climate control system for a swiftlet (edible bird's nest) farm, designed and 
 - Custom PCB and firmware
 - ESP32 and Raspberry Pi
 - Closed-loop humidity and temperature control
-- YOLO computer vision that counts the birds
+- YOLO computer vision on an on-site gateway that counts the birds
+- Over-the-air firmware updates
 
 </td>
 </tr>
@@ -103,7 +105,7 @@ Decision-support platform built with **PUPR BBWS Serayu Opak** and **Universitas
 
 - 14 dams
 - 493 water-gate points
-- 27 real-time SCADA telemetry streams
+- 27 real-time SCADA telemetry streams over cellular IoT and radio
 - SCADA, GIS, CCTV and field-system integration
 - Delivered in 3 months after a previous 6-month attempt stalled
 
@@ -120,7 +122,8 @@ Decision-support platform built with **PUPR BBWS Serayu Opak** and **Universitas
 A conversational digital avatar built with **ChatGPT**, **ElevenLabs**, **Unreal Engine 5** and **MetaHuman**.
 
 - Built in three days for **World Water Forum 2024**
-- Connected to a SCADA backend to read live telemetry and trigger allow-listed commands (**GITEX Asia 2025**)
+- Connected to a SCADA backend with tool calling and structured outputs to read live telemetry and trigger validated, allow-listed commands (**GITEX Asia 2025**)
+- Model-agnostic, and integrated with Cadiaq
 - Adapted as the Diponegoro Digital Avatar for the **National Gallery of Indonesia**
 
 </td>
@@ -129,18 +132,18 @@ A conversational digital avatar built with **ChatGPT**, **ElevenLabs**, **Unreal
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">Integrated Utility Platform</h3>
+<h3 align="center">Water and Utility Telemetry</h3>
 
 <p align="center">
-  Real-Time Infrastructure Monitoring
+  Across Several Projects
 </p>
 
-Operational platform connecting enterprise applications, GIS, SCADA, PLCs, IoT devices and telemetry. Field sensors installed and calibrated on site.
+Telemetry work across several water and utility projects, connecting SCADA, PLCs, IoT sensors and GIS. Field sensors installed and calibrated on site.
 
 - 4 operational branches
 - 127 infrastructure assets
 - ~365,000 telemetry readings per month
-- Modbus, OPC UA and MQTT
+- Modbus, OPC UA, MQTT and LoRaWAN
 
 </td>
 
@@ -204,7 +207,7 @@ A CNC training machine for **PT EFCONUCO Teknik Indonesia**, reverse-engineered 
 
 **Embedded & Hardware**
 
-`ESP32` `Raspberry Pi` `Arduino` `EasyEDA` `SOLIDWORKS` `FANUC Ladder`
+`ESP32` `Raspberry Pi` `Arduino` `EasyEDA` `SOLIDWORKS` `FANUC Ladder` `LoRaWAN` `Cellular IoT`
 
 **Languages**
 
